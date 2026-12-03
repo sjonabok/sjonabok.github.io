@@ -250,5 +250,5 @@
 	ignore = untracked
 [submodule "digitiser"]
 	path = digitiser
-	url = https://github.com/sjonabok/Sjonabok.git
+	url = https://github.com/sjonabok/digitiser.git
 	branch = main

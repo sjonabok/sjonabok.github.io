@@ -2,7 +2,7 @@
 #
 # The charts come from the dataset repos, pinned here as submodules in data/<id>.
 # The gallery data (patterns.json, PNGs, chart counts, the manuscript map) is made
-# by the digitiser (sjonabok/Sjonabok, pinned as the submodule digitiser/) from
+# by the digitiser (sjonabok/digitiser, pinned as the submodule digitiser/) from
 # those charts, then copied in here before Quarto renders the site.
 #
 # make init      : fetch the submodules (data/* and digitiser, not digitiser's own data/)
