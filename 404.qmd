@@ -1,0 +1,15 @@
+---
+title: "Page not found"
+---
+
+```{=html}
+<script>
+  // The gallery used to live at /Sjonabok/; send old links to the same page here.
+  (function () {
+    var m = location.pathname.match(/^\/Sjonabok(\/.*)?$/i);
+    if (m) location.replace((m[1] || "/") + location.search + location.hash);
+  })();
+</script>
+```
+
+This page does not exist. Go to the [gallery](/) or use the search above.
