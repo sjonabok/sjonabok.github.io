@@ -1,0 +1,10 @@
+# made by `make data` from the digitiser
+/patterns/
+/map/
+/_counts.yml
+# Quarto
+/_site/
+/.quarto/
+__pycache__/
+
+**/*.quarto_ipynb
