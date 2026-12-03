@@ -1,3 +1,28 @@
 # sjonabok.github.io
 
 The Sjónabók gallery website, published at <https://sjonabok.github.io/>.
+
+This repo holds only the website: the Quarto pages, JavaScript, styles and images.
+Everything it shows is made from two kinds of submodule:
+
+- `data/<id>`: the dataset repos (`sjonabok/data-<id>`), one per manuscript or
+  pattern book. Their pinned commits are the charts the site publishes.
+- `digitiser/`: [sjonabok/Sjonabok](https://github.com/sjonabok/Sjonabok), the code that
+  reads the patterns and measures them. `make data` runs it on `data/` to make the
+  gallery data (`patterns/`, `map/web/`, `_counts.yml`), which is not committed here.
+
+```sh
+git clone --recurse-submodules=data --recurse-submodules=digitiser https://github.com/sjonabok/sjonabok.github.io
+# or, in a plain clone:
+make init        # fetch data/* and digitiser/ (not the digitiser's own data/)
+pip install -r requirements.txt
+make site        # build the gallery data, then render the site into _site/
+make preview     # live preview while editing pages
+```
+
+The **Deploy site** Action builds the site on every pull request and publishes it
+from `main`. The **Update digitiser and datasets** Action moves the submodules to
+the latest main of each repo once a week (or when run by hand) and opens a pull
+request.
+
+Charts and new variations by Helga Ingimundardóttir, Háskóli Íslands, CC BY 4.0.
