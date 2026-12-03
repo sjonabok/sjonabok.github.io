@@ -1,5 +1,5 @@
-// Cookie consent for the HiDef Textiles sites (main site, Sjonabok gallery,
-// Sjonabok-stafrof), built on Klaro! (klaro.js, BSD-3-Clause, see
+// Cookie consent for the HiDef Textiles sites (main site, Sjónabók gallery at sjonabok.github.io,
+// stafrof), built on Klaro! (klaro.js, BSD-3-Clause, see
 // LICENSE-klaro), the same consent manager hi.is uses. Our own wording.
 // Keep this file identical in all three repositories.
 //
