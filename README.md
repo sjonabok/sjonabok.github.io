@@ -7,7 +7,7 @@ Everything it shows is made from two kinds of submodule:
 
 - `data/<id>`: the dataset repos (`sjonabok/data-<id>`), one per manuscript or
   pattern book. Their pinned commits are the charts the site publishes.
-- `digitiser/`: [sjonabok/Sjonabok](https://github.com/sjonabok/Sjonabok), the code that
+- `digitiser/`: [sjonabok/digitiser](https://github.com/sjonabok/digitiser), the code that
   reads the patterns and measures them. `make data` runs it on `data/` to make the
   gallery data (`patterns/`, `map/web/`, `_counts.yml`), which is not committed here.
 

@@ -28,7 +28,7 @@ website:
   title: "Sjónabók gallery"
   description: "Browse and inspect the Icelandic embroidery patterns and alphabets of Íslensk sjónabók, digitised as charts by HiDef Textiles."
   site-url: https://sjonabok.github.io/
-  repo-url: https://github.com/sjonabok/Sjonabok
+  repo-url: https://github.com/sjonabok/digitiser
   favicon: img/hi/favicon.svg
   search: true
   navbar:
@@ -50,7 +50,7 @@ website:
         href: about.qmd
     tools:
       - icon: github
-        href: https://github.com/sjonabok/Sjonabok
+        href: https://github.com/sjonabok/digitiser
         aria-label: GitHub
   page-footer:
     # The HÍ logo is drawn in front of the credit by styles/footer.css.
@@ -64,13 +64,13 @@ website:
       [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
     right:
       - text: "Report an issue"
-        href: https://github.com/sjonabok/Sjonabok/issues/new
+        href: https://github.com/sjonabok/digitiser/issues/new
       - text: "Cookie settings"
         href: "#analytics-settings"
       - text: "HiDef textíll"
         href: https://hideftextiles.github.io/
       - icon: github
-        href: https://github.com/sjonabok/Sjonabok
+        href: https://github.com/sjonabok/digitiser
         aria-label: GitHub
 
 format:
