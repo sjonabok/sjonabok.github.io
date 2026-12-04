@@ -31,3 +31,32 @@ body::after {
 @media (max-width: 1500px) {
   body::after { display: none; }
 }
+
+/* Gallery front page: the Sjónabók mark (HÍ head in a Sjónabók border, the
+   sjonabok org avatar) sits as a faint watermark to the right of the intro
+   text, in place of the corner HÍ watermark. */
+.gallery-home::after { display: none; }
+
+.gallery-home #title-block-header { position: relative; }
+
+.gallery-home #title-block-header::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: calc(100% + 3rem);
+  width: 220px;
+  height: 220px;
+  background-color: rgba(16, 9, 159, 0.08); /* faint HÍ blue */
+  mask-image: url("../img/hi/sjonabok-mark.svg");
+  -webkit-mask-image: url("../img/hi/sjonabok-mark.svg");
+  mask-repeat: no-repeat;
+  -webkit-mask-repeat: no-repeat;
+  mask-size: contain;
+  -webkit-mask-size: contain;
+  pointer-events: none;
+}
+
+/* Only where the intro leaves room on its right (it is capped at 60rem). */
+@media (max-width: 1399.98px) {
+  .gallery-home #title-block-header::after { display: none; }
+}
