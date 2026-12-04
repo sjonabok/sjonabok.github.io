@@ -1,6 +1,6 @@
 # Sjonabok pattern gallery. Same HÍ look as the HiDef textíll site
-# (styles/ and img/hi/ are copied from HiDefTextiles/hidefTextiles.github.io,
-# refresh them with scripts/sync-theme.sh). Build with `make site`; patterns/,
+# (styles/, img/hi/, consent/ and the Sites menu _sites.yml are copied from
+# HiDefTextiles/hidefTextiles.github.io, refresh them with make sync-chrome). Build with `make site`; patterns/,
 # map/web/ and _counts.yml are made by the digitiser (`make data`, see Makefile).
 project:
   type: website
@@ -23,6 +23,11 @@ lang: en
 # chart counts, written by scripts/counts.py (make counts) from the chart files
 metadata-files:
   - _counts.yml
+  # Sites menu and search box shared with the other HiDef sites (make sync-chrome)
+  - _sites.yml
+
+language:
+  search-text-placeholder: "Search"
 
 website:
   title: "Sjónabók gallery"
@@ -30,7 +35,6 @@ website:
   site-url: https://sjonabok.github.io/
   repo-url: https://github.com/sjonabok/digitiser
   favicon: img/hi/favicon.svg
-  search: true
   navbar:
     logo: img/hi/hi_named_logo-en.svg
     logo-alt: "University of Iceland"
@@ -48,27 +52,31 @@ website:
         href: reading.qmd
       - text: "About"
         href: about.qmd
-    tools:
-      - icon: github
-        href: https://github.com/sjonabok/digitiser
-        aria-label: GitHub
   page-footer:
-    # The HÍ logo is drawn in front of the credit by styles/footer.css.
+    # Same pattern as Sjónabókarstafróf (see chrome/README.md in the HiDef
+    # textíll repo): one credit sentence left, the same links right.
     # "Report an issue" lives here rather than as a Quarto repo-action, which
     # put it in the middle of the footer.
     left: |
-      Patterns from historical pattern books and manuscripts, 16th to 19th century:
-      Icelandic manuscripts (*Íslensk sjónabók*, 2009) and printed European books.
+      Patterns from historical pattern books and manuscripts, 16th to 19th century.
       The originals are in the public domain. Charts and new variations by Helga
       Ingimundardóttir, Háskóli Íslands ([HiDef Textiles](https://hideftextiles.github.io/)),
       [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
     right:
+      - text: "References"
+        href: references.qmd
       - text: "Report an issue"
         href: https://github.com/sjonabok/digitiser/issues/new
+      - text: "Privacy"
+        href: about.qmd#privacy
       - text: "Cookie settings"
         href: "#analytics-settings"
-      - text: "HiDef textíll"
-        href: https://hideftextiles.github.io/
+      - icon: instagram
+        href: https://www.instagram.com/hideftextiles/
+        aria-label: Instagram
+      - icon: facebook
+        href: https://www.facebook.com/profile.php?id=61561112782546
+        aria-label: Facebook
       - icon: github
         href: https://github.com/sjonabok/digitiser
         aria-label: GitHub

@@ -1,0 +1,20 @@
+---
+title: "References"
+bibliography: references.bib
+nocite: |
+  @*
+---
+
+The Icelandic patterns come from *Íslensk sjónabók* (2009), which reproduces ten pattern
+books kept at Þjóðminjasafn Íslands (the National Museum of Iceland) and Nationalmuseet in
+Copenhagen. The European charts are read from scans of printed and manuscript pattern books;
+each chart in the gallery links to the record of the book it comes from. How the charts are
+made is described on [About](about.qmd) and [How we read old books](reading.qmd).
+
+This list is written by `scripts/references.py` from the digitiser's
+[`books/books.csv`](https://github.com/sjonabok/digitiser/blob/main/books/books.csv) and
+[`gallery/map/manuscripts.csv`](https://github.com/sjonabok/digitiser/blob/main/gallery/map/manuscripts.csv),
+so it lists only the books that have charts in the gallery.
+
+::: {#refs}
+:::
