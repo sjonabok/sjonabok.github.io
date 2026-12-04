@@ -91,6 +91,7 @@ format:
     css:
       - styles/jost/jost.css
       - styles/hi-watermark.css
+      - styles/sjonabok-mark.css
       - styles/footer.css
     include-in-header:
       # Cookie consent (Klaro!, as on hi.is) and the Google Tag Manager
