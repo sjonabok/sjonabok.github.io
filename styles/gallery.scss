@@ -537,3 +537,12 @@ iframe.manuscript-map {
   .tile .cap a { color: $hi-blue; }
   .hint { font-size: 0.9rem; color: rgba($hi-ink, 0.7); }
 }
+
+// ── Navbar title ─────────────────────────────────────────────────────────────
+// The title is centred over the whole bar (hi-site.scss); with this site's long
+// menu it ran into the menu items on screens narrower than about 1700px. The
+// HÍ logo and the menu already say where you are, so it is shown only when
+// there is room.
+@media (max-width: 1699.98px) {
+  .navbar .navbar-brand:not(.navbar-brand-logo) { display: none; }
+}

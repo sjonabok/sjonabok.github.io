@@ -10,6 +10,8 @@
 # make site      : data + quarto render -> _site/
 # make preview   : data + quarto preview
 # make clean
+# make sync-chrome : copy the shared HÍ theme, consent and Sites menu from the HiDef textíll site
+# make references  : rewrite references.bib from the digitiser's book and manuscript lists
 DIGITISER = digitiser
 DATA = $(CURDIR)/data
 DG = $(DIGITISER)/gallery
@@ -33,7 +35,14 @@ site: data
 preview: data
 	quarto preview
 
+sync-chrome:
+	sh scripts/sync-chrome.sh
+
+references:
+	@test -f $(DIGITISER)/books/books.csv || $(MAKE) init
+	python3 scripts/references.py $(DIGITISER) > references.bib
+
 clean:
 	rm -rf _site .quarto patterns map _counts.yml
 
-.PHONY: init data site preview clean
+.PHONY: init data site preview clean sync-chrome references
