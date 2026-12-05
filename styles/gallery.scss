@@ -396,8 +396,63 @@ dialog.detail {
 // A {{< meta >}} shortcode in a table cell comes out as <td><p>n</p></td>
 td > p:only-child { margin: 0; }
 
+// ── Fold-away filter panel (wide screens) ────────────────────────────────────
+// The Filters bar at the top of the panel folds it into a thin tab on the left
+// (gallery.js toggles .filters-collapsed), so the thumbnails get the width.
+@media (min-width: 861px) {
+  .filters { padding-top: 0; }
+  .filters .filter-head { margin-top: 0; padding-top: 0.4rem; top: 2.3rem; }
+  .filter-toggle {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    width: calc(100% + 2rem);
+    height: 2.3rem;
+    margin: 0 -1rem;
+    padding: 0 1rem;
+    border: none;
+    background: $hi-paper;
+    color: $hi-blue;
+    font-weight: 700;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    .active-n { display: none; }
+    &::after { content: "‹"; margin-left: auto; font-size: 1.4rem; line-height: 1; }
+    &:hover, &:focus-visible { background: darken($hi-paper, 4%); }
+  }
+
+  #gallery.gallery.filters-collapsed { grid-template-columns: 2.4rem minmax(0, 1fr) !important; }
+  .filters-collapsed {
+    .filters { padding: 0; overflow: visible; }
+    .filter-body { display: none; }
+    .filter-toggle {
+      writing-mode: vertical-rl;
+      width: 100%;
+      height: auto;
+      margin: 0;
+      padding: 0.7rem 0 0.9rem;
+      gap: 0.6rem;
+      &::after { content: "›"; order: -1; margin: 0; writing-mode: horizontal-tb; }
+      &:hover, &:focus-visible { background: darken($hi-paper, 4%); }
+      // a dot shows that filters are on while the panel is folded
+      &:not([data-on="0"])[data-on]::before {
+        content: "";
+        order: 2;
+        width: 0.5rem;
+        height: 0.5rem;
+        border-radius: 50%;
+        background: $hi-pink;
+      }
+    }
+  }
+}
+
 // ── Phones and small tablets ─────────────────────────────────────────────────
-.filter-toggle { display: none; }
 
 @media (max-width: 860px) {
   // the centred navbar title collides with the logo on narrow screens

@@ -238,6 +238,7 @@
     counts($("f-sym"), "sym", (p) => SYM_FILTERS.map(([key]) => key).filter((key) => hasSymmetry(p, key)));
     const active = FILTER_KEYS.reduce((n, k) => n + state[k].size, 0) + (state.q ? 1 : 0);
     $("active-n").textContent = active ? `(${active} on) · ${shown.length} shown` : `· ${shown.length} patterns`;
+    $("toggle-filters").dataset.on = active;   // dot on the folded tab when filters are on
     saveUrl();
   }
 
@@ -646,13 +647,37 @@
       document.querySelectorAll(".range").forEach((r) => r.reset());
       update();
     });
-    $("toggle-filters").addEventListener("click", (e) => {
-      const open = document.querySelector(".filters").classList.toggle("open");
-      e.currentTarget.setAttribute("aria-expanded", open);
-    });
+    setupFilterToggle();
     setupDetail();
     update();
     if (location.hash.length > 1) openDetail(decodeURIComponent(location.hash.slice(1)));
+  }
+
+  // The Filters button: on wide screens it folds the panel into a thin tab on
+  // the left (folded by default, the choice is remembered in localStorage);
+  // on phones it opens and closes the filter bar above the results.
+  function setupFilterToggle() {
+    const KEY = "sjonabok.filtersOpen";
+    const gallery = $("gallery"), panel = document.querySelector(".filters"), btn = $("toggle-filters");
+    const narrow = window.matchMedia("(max-width: 860px)");
+    let wideOpen = false;
+    try { wideOpen = localStorage.getItem(KEY) === "1"; } catch (e) { /* storage blocked */ }
+    const sync = () => {
+      gallery.classList.toggle("filters-collapsed", !wideOpen);
+      const open = narrow.matches ? panel.classList.contains("open") : wideOpen;
+      btn.setAttribute("aria-expanded", open);
+      btn.title = open ? "Hide filters" : "Show filters";
+    };
+    btn.addEventListener("click", () => {
+      if (narrow.matches) panel.classList.toggle("open");
+      else {
+        wideOpen = !wideOpen;
+        try { localStorage.setItem(KEY, wideOpen ? "1" : "0"); } catch (e) { /* storage blocked */ }
+      }
+      sync();
+    });
+    narrow.addEventListener("change", sync);
+    sync();
   }
 
   // inside an iframe (e.g. on hideftextiles.github.io) drop the site chrome
