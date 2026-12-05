@@ -21,9 +21,9 @@ We have made posters from the patterns of the ten manuscripts, in English and Ic
 ## English
 
 ::: {.poster-grid}
-[![Bands: every band that repeats.](img/posters/poster-bands-ikea50x70-a2-en.webp)](img/posters/poster-bands-ikea50x70-a2-en.webp)
+[![Bands: every band.](img/posters/poster-bands-ikea50x70-a2-en.webp)](img/posters/poster-bands-ikea50x70-a2-en.webp)
 
-[![Motifs: every motif, rosette and one-off band.](img/posters/poster-motifs-ikea50x70-a2-en.webp)](img/posters/poster-motifs-ikea50x70-a2-en.webp)
+[![Motifs: every motif and rosette.](img/posters/poster-motifs-ikea50x70-a2-en.webp)](img/posters/poster-motifs-ikea50x70-a2-en.webp)
 
 [![Alphabets: every alphabet sheet.](img/posters/poster-alphabets-ikea50x70-a2-en.webp)](img/posters/poster-alphabets-ikea50x70-a2-en.webp)
 
@@ -32,9 +32,9 @@ We have made posters from the patterns of the ten manuscripts, in English and Ic
 ## Íslenska
 
 ::: {.poster-grid}
-[![Bekkir: allir bekkir sem endurtaka sig.](img/posters/poster-bands-ikea50x70-a2-is.webp)](img/posters/poster-bands-ikea50x70-a2-is.webp)
+[![Bekkir: allir bekkir.](img/posters/poster-bands-ikea50x70-a2-is.webp)](img/posters/poster-bands-ikea50x70-a2-is.webp)
 
-[![Mynstur: öll mynstur, rósir og stakir bekkir.](img/posters/poster-motifs-ikea50x70-a2-is.webp)](img/posters/poster-motifs-ikea50x70-a2-is.webp)
+[![Mynstur: öll mynstur og rósir.](img/posters/poster-motifs-ikea50x70-a2-is.webp)](img/posters/poster-motifs-ikea50x70-a2-is.webp)
 
 [![Stafróf: allar stafrófssíður.](img/posters/poster-alphabets-ikea50x70-a2-is.webp)](img/posters/poster-alphabets-ikea50x70-a2-is.webp)
 
