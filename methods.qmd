@@ -310,7 +310,7 @@ the image models (62% leaving each labelled chart out), and mixed in at 0.2 they
 against 80%) but not the fair test (79% against 82%). So they are not yet part of the learnt
 weights. Their main use is the question of how motifs travelled and changed:
 
-![Sub-motifs of at least 40 cells found in three or more manuscripts, the manuscripts in time order (`timeline.R`). Dot size is the number of charts.](images/submotif-timeline.png){width=100%}
+![Sub-motifs of at least 40 cells found in three or more manuscripts, the manuscripts in time order (`timeline.R`). Dot size is the number of charts.](img/submotif-timeline.png){width=100%}
 
 Some figures are in nearly every manuscript from the 17th-century Þjms. 1105 to the 1780s, such as
 the eight-petal rose and several eight-pointed stars; others, such as the deer and the pair of
