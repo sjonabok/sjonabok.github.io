@@ -357,6 +357,11 @@ works like the one on hi.is and uses the same open-source consent manager,
   the pages you open, your browser type and an approximate location (country or city). Google
   Analytics 4 does not store IP addresses, and advertising features are switched off.
 
+**Machine translation**: the **Translate** menu in the header links to Google Translate
+(`translate.goog`). Nothing is sent to Google until you pick a language. Google then fetches the
+page from this site and translates it, under [Google's privacy policy](https://policies.google.com/privacy).
+Machine translation can get names and technical terms wrong; the English text is the reference.
+
 The Jost typeface is hosted on the site itself, so nothing is loaded from Google Fonts.
 
 Your choice applies to the Sjónabók sites on

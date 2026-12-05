@@ -101,6 +101,9 @@ format:
           <meta name="ga-measurement-id" content="GTM-5XPW89B4" data-langs="en is"
             data-privacy-href="/about.html#privacy">
       - file: consent.html
+    include-after-body:
+      # Points the Translate menu (in _sites.yml) at the page being read.
+      - machine-translate.html
     toc: true
     smooth-scroll: true
     anchor-sections: true
