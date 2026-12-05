@@ -9,9 +9,9 @@ include-after-body:
 ---
 
 ```{=html}
-<div id="gallery" class="gallery">
+<div id="gallery" class="gallery filters-collapsed">
 <aside class="filters" aria-label="Filters">
-<button id="toggle-filters" class="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-body">Filters <span id="active-n" class="active-n"></span></button>
+<button id="toggle-filters" class="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-body" title="Show filters">Filters <span id="active-n" class="active-n"></span></button>
 <div id="filter-body" class="filter-body">
 <div class="filter-head">
 <input id="q" type="search" placeholder="Search by file name, e.g. 5898_246" aria-label="Search patterns">
