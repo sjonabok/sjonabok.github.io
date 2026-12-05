@@ -30,7 +30,7 @@ language:
   search-text-placeholder: "Search"
 
 website:
-  title: "Sjónabók gallery"
+  title: "Sjónabók"
   description: "Browse and inspect the Icelandic embroidery patterns and alphabets of Íslensk sjónabók, digitised as charts by HiDef Textiles."
   site-url: https://sjonabok.github.io/
   repo-url: https://github.com/sjonabok/digitiser
