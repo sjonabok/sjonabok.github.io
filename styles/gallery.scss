@@ -372,6 +372,13 @@ dialog.detail {
   padding: 0.5rem;
   background: #fff;
 }
+// Band poster on Explore: framed picture in English / Icelandic tabs
+.poster-tabs img {
+  display: block;
+  width: 100%;
+  max-width: 34rem;
+  margin: 0 auto;
+}
 .source-legend {
   list-style: none;
   padding: 0;
