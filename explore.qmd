@@ -13,40 +13,32 @@ hi = ({domain: [...kinds.values()], range: ["#10099F", "#2DD2C0", "#d61f69", "#F
 rows = P.map(p => ({...p, type: kinds.get(p.kind), group: p.frieze ?? p.point ?? "none"}))
 ```
 
-## Every pattern on two sheets
+## Posters
 
-Bands and motifs are shown apart, each packed tightly. Each colour is one source, in order from the top, so the colour changes run across the sheet. Click a source to open its patterns in the gallery, or a picture to see it full size.
-
-```{ojs}
-//| echo: false
-sourceColors = {
-  const m = new Map();
-  for (const p of P) if (!m.has(p.source)) m.set(p.source, {label: p.source_label, color: p.color, n: 0});
-  for (const p of P) m.get(p.source).n++;
-  return m;
-}
-html`<ul class="source-legend">${[...sourceColors].map(([s, d]) =>
-  html`<li><a href="index.html?source=${s}"><span class="swatch" style="background:${d.color}"></span>${d.label}</a></li>`)}</ul>`
-```
-
-### Bands, as a poster
-
-Every band that repeats (borders, edgings and vertical bands laid flat, each repeated to the same length), set as a poster. **Posters are available** in English and Icelandic: an A2 print for a 50x70 cm frame with a white mount. On the poster the manuscripts are numbered in time order and have their own legend.
+We have made posters from the patterns of the ten manuscripts, in English and Icelandic: bands, motifs and alphabets.
 
 ::: {.panel-tabset .poster-tabs}
 ## English
 
-![The Sjónabók band poster in English, in a black frame with a white mount.](img/posters/poster-bands-ikea50x70-a2-en.webp){fig-alt="Poster titled Sjónabók: rows of small embroidery bands in rainbow colours, one colour per manuscript, with a legend below, in a black frame"}
+::: {.poster-grid}
+[![Bands: every band.](img/posters/poster-bands-ikea50x70-a2-en.webp)](img/posters/poster-bands-ikea50x70-a2-en.webp)
+
+[![Motifs: every motif and rosette.](img/posters/poster-motifs-ikea50x70-a2-en.webp)](img/posters/poster-motifs-ikea50x70-a2-en.webp)
+
+[![Alphabets: every alphabet sheet.](img/posters/poster-alphabets-ikea50x70-a2-en.webp)](img/posters/poster-alphabets-ikea50x70-a2-en.webp)
+
+:::
 
 ## Íslenska
 
-![Sjónabókarplakatið á íslensku, í svörtum ramma með hvítu karton.](img/posters/poster-bands-ikea50x70-a2-is.webp){fig-alt="Plakat með titlinum Sjónabók: raðir af litlum útsaumsbekkjum í regnbogalitum, einn litur fyrir hvert handrit, í svörtum ramma"}
+::: {.poster-grid}
+[![Bekkir: allir bekkir.](img/posters/poster-bands-ikea50x70-a2-is.webp)](img/posters/poster-bands-ikea50x70-a2-is.webp)
+
+[![Mynstur: öll mynstur og rósir.](img/posters/poster-motifs-ikea50x70-a2-is.webp)](img/posters/poster-motifs-ikea50x70-a2-is.webp)
+
+[![Stafróf: allar stafrófssíður.](img/posters/poster-alphabets-ikea50x70-a2-is.webp)](img/posters/poster-alphabets-ikea50x70-a2-is.webp)
+
 :::
-
-### Motifs, rosettes and one-off bands
-
-::: {.overview-sheet}
-[![Every motif and rosette, and the bands that do not repeat, at their own size and packed as tightly as possible.](patterns/overview-motifs.png){fig-alt="Small embroidery motifs and rosettes packed together, coloured by source manuscript"}](patterns/overview-motifs.png)
 :::
 
 ## Where the manuscripts come from
