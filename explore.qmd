@@ -15,7 +15,7 @@ rows = P.map(p => ({...p, type: kinds.get(p.kind), group: p.frieze ?? p.point ??
 
 ## Posters
 
-We have made posters from the patterns of the ten manuscripts, in English and Icelandic: bands, motifs and alphabets.
+The embedded poster page shows full A2 prints designed for a 42×59.4 cm frame without a mount. It includes bands, motifs and alphabets from the ten manuscripts, in English and Icelandic.
 
 ```{=html}
 <iframe class="poster-frame" src="https://sjonabok.github.io/posters/" title="Sjónabók posters" loading="lazy"></iframe>
