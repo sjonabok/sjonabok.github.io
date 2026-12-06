@@ -372,16 +372,13 @@ dialog.detail {
   padding: 0.5rem;
   background: #fff;
 }
-// Posters on Explore: three framed posters side by side, per language tab
-.poster-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
-  img { display: block; width: 100%; }
-  figcaption, .figure-caption { font-size: 0.85rem; text-align: center; }
-}
-@media (max-width: 700px) {
-  .poster-grid { grid-template-columns: 1fr; }
+// Posters on Explore: the poster page of sjonabok/posters in an iframe; it
+// reports its height (postMessage), until then a height that fits a phone
+.poster-frame {
+  display: block;
+  width: 100%;
+  height: 900px;
+  border: 0;
 }
 .source-legend {
   list-style: none;
