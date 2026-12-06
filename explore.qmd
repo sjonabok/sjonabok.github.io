@@ -15,28 +15,28 @@ rows = P.map(p => ({...p, type: kinds.get(p.kind), group: p.frieze ?? p.point ??
 
 ## Posters
 
-We have made posters from the patterns of the ten manuscripts, in English and Icelandic: bands, motifs and alphabets.
+We have made full A2 posters from the patterns of the ten manuscripts, in English and Icelandic: bands, motifs and alphabets. They are designed for a 42×59.4 cm frame without a mount.
 
 ::: {.panel-tabset .poster-tabs}
 ## English
 
 ::: {.poster-grid}
-[![Bands: every band.](img/posters/poster-bands-ikea50x70-a2-en.webp)](img/posters/poster-bands-ikea50x70-a2-en.webp)
+[![Bands: every band.](img/posters/poster-bands-noora-a2-en.webp)](img/posters/poster-bands-noora-a2-en.webp)
 
-[![Motifs: every motif and rosette.](img/posters/poster-motifs-ikea50x70-a2-en.webp)](img/posters/poster-motifs-ikea50x70-a2-en.webp)
+[![Motifs: every motif and rosette.](img/posters/poster-motifs-noora-a2-en.webp)](img/posters/poster-motifs-noora-a2-en.webp)
 
-[![Alphabets: every alphabet sheet.](img/posters/poster-alphabets-ikea50x70-a2-en.webp)](img/posters/poster-alphabets-ikea50x70-a2-en.webp)
+[![Alphabets: every alphabet sheet.](img/posters/poster-alphabets-noora-a2-en.webp)](img/posters/poster-alphabets-noora-a2-en.webp)
 
 :::
 
 ## Íslenska
 
 ::: {.poster-grid}
-[![Bekkir: allir bekkir.](img/posters/poster-bands-ikea50x70-a2-is.webp)](img/posters/poster-bands-ikea50x70-a2-is.webp)
+[![Bekkir: allir bekkir.](img/posters/poster-bands-noora-a2-is.webp)](img/posters/poster-bands-noora-a2-is.webp)
 
-[![Mynstur: öll mynstur og rósir.](img/posters/poster-motifs-ikea50x70-a2-is.webp)](img/posters/poster-motifs-ikea50x70-a2-is.webp)
+[![Mynstur: öll mynstur og rósir.](img/posters/poster-motifs-noora-a2-is.webp)](img/posters/poster-motifs-noora-a2-is.webp)
 
-[![Stafróf: allar stafrófssíður.](img/posters/poster-alphabets-ikea50x70-a2-is.webp)](img/posters/poster-alphabets-ikea50x70-a2-is.webp)
+[![Stafróf: allar stafrófssíður.](img/posters/poster-alphabets-noora-a2-is.webp)](img/posters/poster-alphabets-noora-a2-is.webp)
 
 :::
 :::
