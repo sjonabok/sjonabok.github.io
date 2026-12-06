@@ -15,31 +15,17 @@ rows = P.map(p => ({...p, type: kinds.get(p.kind), group: p.frieze ?? p.point ??
 
 ## Posters
 
-We have made full A2 posters from the patterns of the ten manuscripts, in English and Icelandic: bands, motifs and alphabets. They are designed for a 42×59.4 cm frame without a mount.
+The embedded poster page shows full A2 prints designed for a 42×59.4 cm frame without a mount. It includes bands, motifs and alphabets from the ten manuscripts, in English and Icelandic.
 
-::: {.panel-tabset .poster-tabs}
-## English
-
-::: {.poster-grid}
-[![Bands: every band.](img/posters/poster-bands-noora-a2-en.webp)](img/posters/poster-bands-noora-a2-en.webp)
-
-[![Motifs: every motif and rosette.](img/posters/poster-motifs-noora-a2-en.webp)](img/posters/poster-motifs-noora-a2-en.webp)
-
-[![Alphabets: every alphabet sheet.](img/posters/poster-alphabets-noora-a2-en.webp)](img/posters/poster-alphabets-noora-a2-en.webp)
-
-:::
-
-## Íslenska
-
-::: {.poster-grid}
-[![Bekkir: allir bekkir.](img/posters/poster-bands-noora-a2-is.webp)](img/posters/poster-bands-noora-a2-is.webp)
-
-[![Mynstur: öll mynstur og rósir.](img/posters/poster-motifs-noora-a2-is.webp)](img/posters/poster-motifs-noora-a2-is.webp)
-
-[![Stafróf: allar stafrófssíður.](img/posters/poster-alphabets-noora-a2-is.webp)](img/posters/poster-alphabets-noora-a2-is.webp)
-
-:::
-:::
+```{=html}
+<iframe class="poster-frame" src="https://sjonabok.github.io/posters/" title="Sjónabók posters" loading="lazy"></iframe>
+<script>
+addEventListener("message", e => {
+  if (e.origin === "https://sjonabok.github.io" && e.data && e.data.sjonabokPosters)
+    for (const f of document.querySelectorAll(".poster-frame")) f.style.height = e.data.sjonabokPosters + "px";
+});
+</script>
+```
 
 ## Where the manuscripts come from
 
